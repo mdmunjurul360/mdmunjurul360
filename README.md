@@ -1,5 +1,7 @@
 # Hi, I'm MD Munjurul Islam 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=mdmunjurul360&label=Profile%20views&color=0e75b6&style=flat)
+
 🚀 Software Engineer & Full Stack Developer
 
 🤖 Building AI-powered automation tools and modern web applications.
