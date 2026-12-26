@@ -18,7 +18,7 @@
 ## 🌐 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-munjurul-islam-863b8a262)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://munjurul.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://munjurulislam.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:munjurul631@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdmunjurul360)
 [![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/munjurul360)
@@ -41,6 +41,8 @@
 
 | Project | Description | Stack |
 |--------|-------------|--------|
+| **[hospital_management_system](https://github.com/mdmunjurul360/hospital_management_system)** | Role-based hospital system — Owner/Admin/Doctor/Patient dashboards, bed/ICU/OT map, pharmacy, billing, lab reports | React · TypeScript · NestJS · Prisma |
+| **[restaurant_management_system](https://github.com/mdmunjurul360/restaurant_management_system)** | Full-stack restaurant system — Admin/Owner/Staff/Customer dashboards, ordering, table booking, inventory, profit/loss reports | React · TypeScript · Node.js · Express |
 | **[aru-ai-assistant](https://github.com/mdmunjurul360/aru-ai-assistant)** | Personal AI assistant with long-term memory, task management, scheduling, and automation. | Python · Telethon · Groq · SQLite |
 | **[Rice-Leaf-Disease-Detection](https://github.com/mdmunjurul360/Rice-Leaf-Disease-Detection)** | Academic thesis project for ML-assisted rice leaf disease detection (academic / portfolio) | TypeScript · React · Python · ML |
 | **[tradecore-portal](https://github.com/mdmunjurul360/tradecore-portal)** | Full-stack trading portal concept | Next.js · NestJS · Prisma · PostgreSQL |
@@ -111,7 +113,7 @@ I'm open to **internships**, **junior roles**, and collaboration opportunities.
 
 - **Email:** [munjurul631@gmail.com](mailto:munjurul631@gmail.com)
 - **LinkedIn:** [md-munjurul-islam](https://linkedin.com/in/md-munjurul-islam-863b8a262)
-- **Portfolio:** [munjurul.vercel.app](https://munjurul.vercel.app)
+- **Portfolio:** [munjurulislam.com](https://munjurulislam.com)
 - **GitHub:** [mdmunjurul360](https://github.com/mdmunjurul360)
 
 ---
