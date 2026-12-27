@@ -17,7 +17,7 @@
 
 ## 🌐 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-munjurul-islam-863b8a262)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/munjurul360)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://munjurulislam.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:munjurul631@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdmunjurul360)
@@ -112,7 +112,7 @@
 I'm open to **internships**, **junior roles**, and collaboration opportunities.
 
 - **Email:** [munjurul631@gmail.com](mailto:munjurul631@gmail.com)
-- **LinkedIn:** [md-munjurul-islam](https://linkedin.com/in/md-munjurul-islam-863b8a262)
+- **LinkedIn:** [munjurul360](https://www.linkedin.com/in/munjurul360)
 - **Portfolio:** [munjurulislam.com](https://munjurulislam.com)
 - **GitHub:** [mdmunjurul360](https://github.com/mdmunjurul360)
 
